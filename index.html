@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="checkout-container">
+
+        <!-- Billing Form -->
+        <div class="billing-section">
+
+            <h2>Billing Details</h2>
+
+            <form id="checkout-form">
+
+                <input type="text" placeholder="Full Name" required>
+
+                <input type="email" placeholder="Email Address" required>
+
+                <input type="text" placeholder="Address" required>
+
+                <input type="text" placeholder="City" required>
+
+                <input type="text" placeholder="ZIP Code" required>
+
+                <input type="text" placeholder="Card Number" required>
+
+                <button type="submit">Place Order</button>
+
+            </form>
+
+        </div>
+
+        <!-- Order Summary -->
+        <div class="summary-section">
+
+            <h2>Order Summary</h2>
+
+            <div class="summary-item">
+                <p>Wireless Headphones</p>
+                <span>₹1999</span>
+            </div>
+
+            <div class="summary-item">
+                <p>Smart Watch</p>
+                <span>₹2999</span>
+            </div>
+
+            <hr>
+
+            <div class="total">
+                <h3>Total</h3>
+                <h3>₹4998</h3>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
